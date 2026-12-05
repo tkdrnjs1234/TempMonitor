@@ -284,6 +284,8 @@
             // 
             // grpRealtime
             // 
+            this.grpRealtime.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.grpRealtime.Controls.Add(this.dgvRealtime);
             this.grpRealtime.Cursor = System.Windows.Forms.Cursors.Default;
             this.grpRealtime.Location = new System.Drawing.Point(11, 382);
@@ -357,6 +359,9 @@
             // 
             // grpChart
             // 
+            this.grpChart.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom)
+            | System.Windows.Forms.AnchorStyles.Left)
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.grpChart.Controls.Add(this.chartTemp);
             this.grpChart.Location = new System.Drawing.Point(289, 14);
             this.grpChart.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
@@ -767,6 +772,9 @@
             this.dgvAlert.AllowUserToAddRows = false;
             this.dgvAlert.AllowUserToDeleteRows = false;
             this.dgvAlert.AllowUserToResizeRows = false;
+            this.dgvAlert.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom)
+            | System.Windows.Forms.AnchorStyles.Left)
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.dgvAlert.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvAlert.BackgroundColor = System.Drawing.Color.White;
             this.dgvAlert.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.SingleHorizontal;
@@ -931,6 +939,9 @@
             this.dgvKakao.AllowUserToAddRows = false;
             this.dgvKakao.AllowUserToDeleteRows = false;
             this.dgvKakao.AllowUserToResizeRows = false;
+            this.dgvKakao.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom)
+            | System.Windows.Forms.AnchorStyles.Left)
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.dgvKakao.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvKakao.BackgroundColor = System.Drawing.Color.White;
             this.dgvKakao.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.SingleHorizontal;
@@ -1366,6 +1377,7 @@
             this.Controls.Add(this.tabMain);
             this.Controls.Add(this.pnlTop);
             this.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.MinimumSize = new System.Drawing.Size(858, 747);
             this.Name = "MainForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "온도 모니터링 시스템";
